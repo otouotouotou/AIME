@@ -1,0 +1,19 @@
+# ビルド生成物・IDE
+/build/
+**/build/
+.idea/
+local.properties
+*.iml
+
+# 署名
+keystore.properties
+*.keystore
+*.jks
+*.p12
+
+# 辞書とモデル (本家の Release から取得する。README 参照)
+entry/src/main/resources/rawfile/kkc_lex.bin
+entry/src/main/resources/rawfile/kkc_model.bin
+models/*.bin
+models/*.tsv
+__pycache__/
